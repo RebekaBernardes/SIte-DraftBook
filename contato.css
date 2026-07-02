@@ -1,0 +1,225 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#e7cdc1;
+}
+
+
+.main-header{
+    background-color:#2a0000;
+    height:90px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 25px;
+
+    border-bottom:3px solid #17a9ff;
+}
+
+
+.logo img{
+    width:100px;
+}
+
+
+.nav-menu{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.nav-menu ul{
+    display:flex;
+    list-style:none;
+    gap:70px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#c79b1f;
+    font-size:1.5rem;
+    font-weight:bold;
+    font-family:'Shadows Into Light', cursive;
+
+    transition:0.3s;
+}
+
+.nav-menu a:hover{
+    color: white;
+}
+
+
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.icon-btn{
+    background:none;
+    border:none;
+    cursor:pointer;
+}
+
+.icon-btn img{
+    width:45px;
+}
+
+.profile-avatar img{
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* --- BANNER HERO --- */
+.hero-banner {
+    /* Substitua pelo nome do arquivo da sua imagem completa */
+    background: url('BANNER\ CONTATO.png') no-repeat center center;
+    background-size: cover; /* Preenche o espaço proporcionalmente */
+    
+    /* Ajuste a altura para bater com a proporção original da sua imagem */
+    height: 480px; 
+    width: 100%;
+    border-bottom: 3px solid #c99c43;
+}
+
+/* Responsividade para telas menores (Celular) */
+@media (max-width: 768px) {
+    .hero-banner {
+        /* Em telas menores, 'contain' garante que nenhum texto da imagem seja cortado */
+        background-size: contain; 
+        height: 250px; /* Reduz a altura no celular para manter a proporção */
+    }
+}
+
+/* --- SEÇÃO DE CONTATO --- */
+.contact-section {
+    padding: 50px 5%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 50px;
+}
+
+/* Colunas Proporcionais */
+.contact-form-wrapper {
+    flex: 1.2;
+}
+
+.contact-info-wrapper {
+    flex: 1;
+    border-left: 1px solid rgba(196, 151, 102, 0.4);
+    padding-left: 50px;
+}
+
+/* Títulos das seções (Envie sua mensagem / Outros canais) */
+.contact-section h2 {
+    font-family: 'Caveat', cursive;
+    color: #b08238;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Formulário */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e1bfa7;
+    background-color: #f9e8de;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    color: #7d5e38;
+}
+
+.contact-form input::placeholder, 
+.contact-form textarea::placeholder {
+    color: #b08238;
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+}
+
+.submit-btn {
+    align-self: center;
+    background-color: #f9e8de;
+    border: 1px solid #e1bfa7;
+    color: #b08238;
+    padding: 12px 40px;
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #e1bfa7;
+    color: #1a0505;
+}
+
+/* Caixa de informações da direita */
+.info-box {
+    background-color: rgba(249, 232, 222, 0.6);
+    border: 1px solid #e1bfa7;
+    padding: 15px;
+    text-align: center;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.info-box h3 {
+    font-size: 14px;
+    color: #ffffff;
+    background-color: #e1bfa7; /* Tarja interna para o título */
+    display: inline-block;
+    padding: 2px 15px;
+    border-radius: 2px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.info-box p {
+    color: #8c7662;
+    font-size: 16px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .contact-info-wrapper {
+        border-left: none;
+        padding-left: 0;
+        margin-top: 40px;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

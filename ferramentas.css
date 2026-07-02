@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background-color:#e7cdc1;
+}
+.main-header {
+    background-color: #1a0202; /* Tom de marrom bem escuro do topo */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid rgba(223, 177, 91, 0.2); /* Linha sutil dourada opcional */
+}
+
+.logo img {
+    height: 60px; /* Ajuste o tamanho da sua logo por aqui */
+    display: block;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 35px; /*Espaço entre os links do menu */
+}
+
+.nav-menu a {
+    color: #dfb15b; /* Cor dourada dos seus textos */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #ffffff; /* O link acende em branco ao passar o mouse */
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.icon-btn img {
+    width: 44px; /*Tamanho da lupa e carrinho */
+    height: 44px; 
+}
+
+.profile-avatar img {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%; /* Deixa a foto redonda */
+    object-fit: cover;
+    border: 2px solid #dfb15b; /* Borda dourada ao redor do perfil */
+}
+
+.product-container {
+    padding: 40px;
+}
+
+/* Mágica do CSS Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas de tamanhos iguais */
+    column-gap: 30px;                     /* Espaço horizontal entre os cards */
+    row-gap: 40px;                        /* Espaço vertical entre as linhas */
+}
+
+/* Card do Produto */
+.product-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Caixa da Imagem */
+.image-wrapper {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.image-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+}
+
+/* Faixa Amarela/Mostarda com o Nome do Produto */
+.product-item h3 {
+    background-color: #BA9423; /* Tom de mostarda escuro */
+    color: #FFFFFF;
+    width: 100%;
+    text-align: center;
+    padding: 12px 5px;
+    font-size: 1.1rem;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.product-item h3 a {
+    color: #FFFFFF;         /* Mantém o texto branco */
+    text-decoration: none;  /* Remove o sublinhado padrão de link */
+    display: block;         /* Faz o link ocupar todo o espaço do h3 */
+    width: 100%;
+    cursor: pointer;        /* Mostra a "mãozinha" do mouse ao passar por cima */
+}
+
+/* Efeito opcional: muda de cor ligeiramente quando o usuário passa o mouse */
+.product-item h3:hover {
+    background-color: #9c7b1c; /* Um mostarda um pouco mais escuro */
+}
+
+/* Responsividade Básica (Para celulares e tablets não quebrarem o layout) */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colunas em tablets */
+    }
+}
+
+@media (max-width: 600px) {
+    .product-grid {
+        grid-template-columns: 1fr; /* 1 coluna em celulares */
+    }
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

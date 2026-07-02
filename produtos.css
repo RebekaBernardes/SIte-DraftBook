@@ -1,0 +1,176 @@
+/* RESET PADRÃO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f3dcd0; /* Cor de fundo bege pastel */
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:#e7cdc1;
+}
+
+
+.main-header{
+    background-color:#2a0000;
+    height:90px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 25px;
+
+    border-bottom:3px solid #17a9ff;
+}
+
+
+.logo img{
+    width:100px;
+}
+
+
+.nav-menu{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.nav-menu ul{
+    display:flex;
+    list-style:none;
+    gap:70px;
+}
+
+.nav-menu a{
+    text-decoration:none;
+    color:#c79b1f;
+    font-size:1.5rem;
+    font-weight:bold;
+    font-family:'Shadows Into Light', cursive;
+
+    transition:0.3s;
+}
+
+.nav-menu a:hover{
+    color: white;
+}
+
+
+.header-right{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.icon-btn{
+    background:none;
+    border:none;
+    cursor:pointer;
+}
+
+.icon-btn img{
+    width:45px;
+}
+
+.profile-avatar img{
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* --- VITRINE DE PRODUTOS --- */
+.products-container {
+    padding: 40px 4%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Distância vertical entre as linhas de produtos */
+}
+
+/* Grid configurada para exibir 4 itens por linha identicamente */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px; /* Espaço lateral entre os cards */
+}
+
+/* Estrutura de cada Bloco de Produto */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+}
+
+/* Container da Imagem para manter o alinhamento quadrado perfeito */
+.product-image {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Garante formato quadrado perfeito */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff; /* Fundo branco para as imagens que possuem transparência */
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem preencher o quadrado perfeitamente */
+}
+
+/* Bloco Dourado com as Informações de Texto e Preço */
+.product-info {
+    background-color: #b18c2b; /* O tom mostarda/dourado da faixa original */
+    padding: 15px 10px;
+    text-align: center;
+    color: #ffffff;
+    border-bottom: 2px solid #8d6d1b; /* Sombra sutil na borda inferior do card */
+}
+
+/* Nome do Produto */
+.product-info h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+
+/* Estilização do Preço adicionado */
+.product-info .price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a0505; /* Tom escuro do header para dar excelente contraste e leitura */
+    background-color: rgba(255, 255, 255, 0.25); /* Fundo sutil para destacar o valor */
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 20px;
+    margin-top: 4px;
+}
+
+/* RESPONSIVIDADE (Ajuste para Tablets e Celulares) */
+@media (max-width: 1024px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 por linha em tablets */
+    }
+}
+
+@media (max-width: 600px) {
+    .products-grid {
+        grid-template-columns: 1fr; /* 1 por linha em celulares verticais */
+    }
+}
